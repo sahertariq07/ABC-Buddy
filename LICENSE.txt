@@ -1,0 +1,26 @@
+ABC Buddy Non-Commercial Licence, version 1.0
+
+Copyright (c) 2026 Saher Tariq. All rights reserved except as granted below.
+
+1. You may use, copy, install, change and share ABC Buddy free of charge
+   for any non-commercial purpose.
+
+2. Teaching is always allowed. Kindergartens, schools, teachers and tutors,
+   paid or unpaid, public or private, may use, copy, install, change and
+   share ABC Buddy in their teaching, free of charge and without asking.
+   Charging their usual fees for care or lessons is allowed, even where the
+   app is used in them. This section applies despite section 3.
+
+3. Except as allowed in section 2, you may not use ABC Buddy, or any version based on it,
+   commercially without written permission from Saher Tariq. That includes
+   selling it, charging for access, or putting advertising in it.
+
+4. Every copy and changed version must keep this licence and the notice
+   "Copyright (c) 2026 Saher Tariq", credit Saher Tariq as the author, and,
+   if changed, say that it was changed.
+
+Fonts, device voices and emoji pictures belong to their owners and are
+covered by their own licences. Your own photos and recordings stay yours.
+
+The app is provided "as is", without warranty of any kind. To the extent the
+law allows, the author is not liable for any loss or damage from using it.

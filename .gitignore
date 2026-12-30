@@ -1,0 +1,17 @@
+# Backups hold family photos and recordings. Never commit them.
+*backup*.json
+*.zip
+# Loose photos and audio
+*.jpg
+*.jpeg
+*.heic
+*.mp3
+*.m4a
+*.wav
+*.webm
+# Computer clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
